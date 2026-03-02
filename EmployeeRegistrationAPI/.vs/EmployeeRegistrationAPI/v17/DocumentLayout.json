@@ -1,0 +1,274 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7C474780-55C7-42D4-A071-FC88236A08F3}|EmployeeRegistrationAPI\\EmployeeRegistrationAPI.csproj|c:\\users\\lungelo mbalane\\onedrive\\documents\\visual studio 2022\\employee_registration_app\\employeeregistrationapi\\employeeregistrationapi\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C474780-55C7-42D4-A071-FC88236A08F3}|EmployeeRegistrationAPI\\EmployeeRegistrationAPI.csproj|solutionrelative:employeeregistrationapi\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{400D01B9-B783-4E56-B78D-3447BFE8D5DF}|_Repository\\_Repository.csproj|c:\\users\\lungelo mbalane\\onedrive\\documents\\visual studio 2022\\employee_registration_app\\employeeregistrationapi\\_repository\\employeerepo\\employeerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{400D01B9-B783-4E56-B78D-3447BFE8D5DF}|_Repository\\_Repository.csproj|solutionrelative:_repository\\employeerepo\\employeerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{533C8D3D-C534-4105-A198-01FF34647670}|_Domain\\_Domain.csproj|c:\\users\\lungelo mbalane\\onedrive\\documents\\visual studio 2022\\employee_registration_app\\employeeregistrationapi\\_domain\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{533C8D3D-C534-4105-A198-01FF34647670}|_Domain\\_Domain.csproj|solutionrelative:_domain\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D5A1369-9171-41CA-A129-DEF83858B4A2}|_Services\\_Services.csproj|c:\\users\\lungelo mbalane\\onedrive\\documents\\visual studio 2022\\employee_registration_app\\employeeregistrationapi\\_services\\employeeservice\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D5A1369-9171-41CA-A129-DEF83858B4A2}|_Services\\_Services.csproj|solutionrelative:_services\\employeeservice\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C474780-55C7-42D4-A071-FC88236A08F3}|EmployeeRegistrationAPI\\EmployeeRegistrationAPI.csproj|c:\\users\\lungelo mbalane\\onedrive\\documents\\visual studio 2022\\employee_registration_app\\employeeregistrationapi\\employeeregistrationapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C474780-55C7-42D4-A071-FC88236A08F3}|EmployeeRegistrationAPI\\EmployeeRegistrationAPI.csproj|solutionrelative:employeeregistrationapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D5A1369-9171-41CA-A129-DEF83858B4A2}|_Services\\_Services.csproj|c:\\users\\lungelo mbalane\\onedrive\\documents\\visual studio 2022\\employee_registration_app\\employeeregistrationapi\\_services\\iemployeeservice\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D5A1369-9171-41CA-A129-DEF83858B4A2}|_Services\\_Services.csproj|solutionrelative:_services\\iemployeeservice\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C474780-55C7-42D4-A071-FC88236A08F3}|EmployeeRegistrationAPI\\EmployeeRegistrationAPI.csproj|c:\\users\\lungelo mbalane\\onedrive\\documents\\visual studio 2022\\employee_registration_app\\employeeregistrationapi\\employeeregistrationapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7C474780-55C7-42D4-A071-FC88236A08F3}|EmployeeRegistrationAPI\\EmployeeRegistrationAPI.csproj|solutionrelative:employeeregistrationapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{400D01B9-B783-4E56-B78D-3447BFE8D5DF}|_Repository\\_Repository.csproj|c:\\users\\lungelo mbalane\\onedrive\\documents\\visual studio 2022\\employee_registration_app\\employeeregistrationapi\\_repository\\iemployeerepo\\iemployeerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{400D01B9-B783-4E56-B78D-3447BFE8D5DF}|_Repository\\_Repository.csproj|solutionrelative:_repository\\iemployeerepo\\iemployeerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDAA7BD1-1818-4BEA-8729-E81B3764114A}|_Entinties\\_Entinties.csproj|c:\\users\\lungelo mbalane\\onedrive\\documents\\visual studio 2022\\employee_registration_app\\employeeregistrationapi\\_entinties\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDAA7BD1-1818-4BEA-8729-E81B3764114A}|_Entinties\\_Entinties.csproj|solutionrelative:_entinties\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C474780-55C7-42D4-A071-FC88236A08F3}|EmployeeRegistrationAPI\\EmployeeRegistrationAPI.csproj|c:\\users\\lungelo mbalane\\onedrive\\documents\\visual studio 2022\\employee_registration_app\\employeeregistrationapi\\employeeregistrationapi\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C474780-55C7-42D4-A071-FC88236A08F3}|EmployeeRegistrationAPI\\EmployeeRegistrationAPI.csproj|solutionrelative:employeeregistrationapi\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C474780-55C7-42D4-A071-FC88236A08F3}|EmployeeRegistrationAPI\\EmployeeRegistrationAPI.csproj|c:\\users\\lungelo mbalane\\onedrive\\documents\\visual studio 2022\\employee_registration_app\\employeeregistrationapi\\employeeregistrationapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7C474780-55C7-42D4-A071-FC88236A08F3}|EmployeeRegistrationAPI\\EmployeeRegistrationAPI.csproj|solutionrelative:employeeregistrationapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C474780-55C7-42D4-A071-FC88236A08F3}|EmployeeRegistrationAPI\\EmployeeRegistrationAPI.csproj|c:\\users\\lungelo mbalane\\onedrive\\documents\\visual studio 2022\\employee_registration_app\\employeeregistrationapi\\employeeregistrationapi\\employeeregistrationapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{7C474780-55C7-42D4-A071-FC88236A08F3}|EmployeeRegistrationAPI\\EmployeeRegistrationAPI.csproj|solutionrelative:employeeregistrationapi\\employeeregistrationapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C474780-55C7-42D4-A071-FC88236A08F3}|EmployeeRegistrationAPI\\EmployeeRegistrationAPI.csproj|c:\\users\\lungelo mbalane\\onedrive\\documents\\visual studio 2022\\employee_registration_app\\employeeregistrationapi\\employeeregistrationapi\\models\\employeesdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C474780-55C7-42D4-A071-FC88236A08F3}|EmployeeRegistrationAPI\\EmployeeRegistrationAPI.csproj|solutionrelative:employeeregistrationapi\\models\\employeesdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C474780-55C7-42D4-A071-FC88236A08F3}|EmployeeRegistrationAPI\\EmployeeRegistrationAPI.csproj|c:\\users\\lungelo mbalane\\onedrive\\documents\\visual studio 2022\\employee_registration_app\\employeeregistrationapi\\employeeregistrationapi\\employeeregistrationapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7C474780-55C7-42D4-A071-FC88236A08F3}|EmployeeRegistrationAPI\\EmployeeRegistrationAPI.csproj|solutionrelative:employeeregistrationapi\\employeeregistrationapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C474780-55C7-42D4-A071-FC88236A08F3}|EmployeeRegistrationAPI\\EmployeeRegistrationAPI.csproj|c:\\users\\lungelo mbalane\\onedrive\\documents\\visual studio 2022\\employee_registration_app\\employeeregistrationapi\\employeeregistrationapi\\migrations\\20260223090305_employeemigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C474780-55C7-42D4-A071-FC88236A08F3}|EmployeeRegistrationAPI\\EmployeeRegistrationAPI.csproj|solutionrelative:employeeregistrationapi\\migrations\\20260223090305_employeemigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\EmployeeRegistrationAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "EmployeeRegistrationAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\EmployeeRegistrationAPI\\appsettings.json",
+              "RelativeToolTip": "EmployeeRegistrationAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-25T11:05:14.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\_Domain\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "_Domain\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\_Domain\\ApplicationDbContext.cs",
+              "RelativeToolTip": "_Domain\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T09:08:01.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IEmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\_Services\\IEmployeeService\\IEmployeeService.cs",
+              "RelativeDocumentMoniker": "_Services\\IEmployeeService\\IEmployeeService.cs",
+              "ToolTip": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\_Services\\IEmployeeService\\IEmployeeService.cs",
+              "RelativeToolTip": "_Services\\IEmployeeService\\IEmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T08:39:57.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\_Services\\EmployeeService\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "_Services\\EmployeeService\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\_Services\\EmployeeService\\EmployeeService.cs",
+              "RelativeToolTip": "_Services\\EmployeeService\\EmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T08:39:31.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\_Repository\\EmployeeRepo\\EmployeeRepo.cs",
+              "RelativeDocumentMoniker": "_Repository\\EmployeeRepo\\EmployeeRepo.cs",
+              "ToolTip": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\_Repository\\EmployeeRepo\\EmployeeRepo.cs",
+              "RelativeToolTip": "_Repository\\EmployeeRepo\\EmployeeRepo.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA9wAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T08:36:43.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IEmployeeRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\_Repository\\IEmployeeRepo\\IEmployeeRepo.cs",
+              "RelativeDocumentMoniker": "_Repository\\IEmployeeRepo\\IEmployeeRepo.cs",
+              "ToolTip": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\_Repository\\IEmployeeRepo\\IEmployeeRepo.cs",
+              "RelativeToolTip": "_Repository\\IEmployeeRepo\\IEmployeeRepo.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T08:35:00.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\_Entinties\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "_Entinties\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\_Entinties\\Models\\Employee.cs",
+              "RelativeToolTip": "_Entinties\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T08:32:12.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\EmployeeRegistrationAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "EmployeeRegistrationAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\EmployeeRegistrationAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "EmployeeRegistrationAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAUAAAAAAAAAAABRwBAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-25T04:02:01.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmployeeRegistrationAPI",
+              "DocumentMoniker": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\EmployeeRegistrationAPI\\EmployeeRegistrationAPI.csproj",
+              "RelativeDocumentMoniker": "EmployeeRegistrationAPI\\EmployeeRegistrationAPI.csproj",
+              "ToolTip": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\EmployeeRegistrationAPI\\EmployeeRegistrationAPI.csproj",
+              "RelativeToolTip": "EmployeeRegistrationAPI\\EmployeeRegistrationAPI.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-25T03:59:11.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\EmployeeRegistrationAPI\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "EmployeeRegistrationAPI\\Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\EmployeeRegistrationAPI\\Controllers\\EmployeesController.cs*",
+              "RelativeToolTip": "EmployeeRegistrationAPI\\Controllers\\EmployeesController.cs*",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwC4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T09:25:41.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20260223090305_EmployeeMigration.cs",
+              "DocumentMoniker": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\EmployeeRegistrationAPI\\Migrations\\20260223090305_EmployeeMigration.cs",
+              "RelativeDocumentMoniker": "EmployeeRegistrationAPI\\Migrations\\20260223090305_EmployeeMigration.cs",
+              "ToolTip": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\EmployeeRegistrationAPI\\Migrations\\20260223090305_EmployeeMigration.cs",
+              "RelativeToolTip": "EmployeeRegistrationAPI\\Migrations\\20260223090305_EmployeeMigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T09:03:06.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmployeeRegistrationAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\EmployeeRegistrationAPI\\EmployeeRegistrationAPI.csproj",
+              "RelativeDocumentMoniker": "EmployeeRegistrationAPI\\EmployeeRegistrationAPI.csproj",
+              "ToolTip": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\EmployeeRegistrationAPI\\EmployeeRegistrationAPI.csproj",
+              "RelativeToolTip": "EmployeeRegistrationAPI\\EmployeeRegistrationAPI.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-23T07:21:18.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmployeesDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\EmployeeRegistrationAPI\\Models\\EmployeesDbContext.cs",
+              "RelativeDocumentMoniker": "EmployeeRegistrationAPI\\Models\\EmployeesDbContext.cs",
+              "ToolTip": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\EmployeeRegistrationAPI\\Models\\EmployeesDbContext.cs",
+              "RelativeToolTip": "EmployeeRegistrationAPI\\Models\\EmployeesDbContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA+wAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T07:18:15.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\EmployeeRegistrationAPI\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeRegistrationAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\EmployeeRegistrationAPI\\Program.cs",
+              "RelativeToolTip": "EmployeeRegistrationAPI\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T07:04:22.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\EmployeeRegistrationAPI\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeRegistrationAPI\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\Lungelo Mbalane\\OneDrive\\Documents\\Visual Studio 2022\\Employee_Registration_App\\EmployeeRegistrationAPI\\EmployeeRegistrationAPI\\Models\\Employee.cs",
+              "RelativeToolTip": "EmployeeRegistrationAPI\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAYAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T06:27:30.482Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

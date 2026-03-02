@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="IEmployeeService\" />
+    <Folder Include="EmployeeService\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\_Repository\_Repository.csproj" />
+  </ItemGroup>
+
+</Project>
